@@ -1,0 +1,824 @@
+<html>
+    <head>
+        <title>Edu</title>
+        
+        <style>
+            .width-100{
+                width: 100%;
+            }
+            .height-100{
+                height: 100%;
+            }
+            .centered{
+                margin-left: auto; margin-right: auto;
+            }
+            .left{
+                float: left;
+            }
+            .right{
+                float: right;
+            }
+            .margin-left{
+                margin-left: 50px;
+            }
+            .margin-right{
+                margin-right: 50px;
+            }
+            .trans-border{
+                border: 1px solid transparent;
+            }
+            .bg{
+                width: 100%; background-position: center; background-attachment: fixed; background-repeat: no-repeat; background-size: cover;
+            }
+            .video{
+                width: 100%; height: 100%; object-fit: cover;
+            }
+            .video-front{
+                width: 100%; height: 100%; background-color: rgba(31, 39, 43, 0.75); position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+            }
+            .video-bg{
+                width: 100%; height: 730px; position: relative;
+            }
+            .border-black{
+                border: 2px solid black;
+            }
+            .header{
+                border: 1px solid transparent; min-height: 100px; background-color: rgba(255, 255, 255, 0.15); display: flex; flex-wrap: wrap;
+            }
+            .logo{
+                float: left; line-height: 60px; margin-right: 40px; color: white; font-size: 28px; font-weight: 700; letter-spacing: 2px; cursor: pointer;
+            }
+            .div-list{
+                float: right; margin-top: 45px; margin-left: 40px; position: relative; font-size: 14px; font-weight: 500; letter-spacing: 1px; padding: 0px 7px;
+            }
+            .list{
+                color: white; padding-left: 7px; padding-right: 7px; letter-spacing: 1px;
+            }
+            .list:hover{
+                color: orange; cursor: pointer;
+            }
+            .h:hover{
+                color: orange; cursor: pointer;
+            }
+            .clr{
+                color: #3cf
+            }
+            .red-button{
+                color: white; background-color: #a12c2f; padding: 12px 30px; border-radius: 22px; font-size: 13px; font-weight: 500; display: inline-block; cursor: pointer;
+            }
+            .div-caption{
+                border: 1px solid transparent; width: 38%; position: absolute; top: 50%; left: 7%; transform: translateY(-50%);
+            }
+            .caption{
+                color: white; line-height: 25px; font-size: 14px; max-width: 570px;
+            }
+            .hello{
+                color: white; font-size: 15px; font-weight: 600; letter-spacing: 1px; margin-top: 0px; margin-bottom: 0px;
+            }
+            .welcome{
+                color: white; font-size: 36px; font-weight: 800; letter-spacing: 1px; margin-top: 20px; margin-bottom: 20px;
+            }
+            .clr-white{
+                color: white;
+            }
+            .services{
+                border: 1px solid transparent; width: 20%; height: 100%; background-image: url(Tasks/EduWebPage/service-item-bg.jpg); background-position: center; background-size: cover; background-repeat: no-repeat; text-align: center; color: white; padding: 40px; border-radius: 20px;
+            }
+            .arrows{
+                width: 50px; height: 50px; background-color: white; text-align: center; color: black; border-radius: 50%; line-height: 50px; font-family: Poppins; font-size: 25px; font-weight: 500; cursor: pointer;
+            }
+            .list2MC{
+                font-size: 15px; color: #1f272b; font-weight: 500; margin-bottom: 15px;
+            }
+            .list2MC:hover{
+                cursor: pointer; color: #a12c2f;
+            }
+            .red-btn2{
+                font-size: 13px; color: #fff; background-color: #a12c2f; padding: 12px 30px; margin-bottom: 0px; border-radius: 22px; font-weight: 500;
+            }
+            .red-btn2:hover{
+                cursor: pointer; background-color: #a12c30ec;
+            }
+            input:focus{
+                outline: none;
+            }
+            textarea:focus{
+                outline: none;
+            }
+            @font-face {
+                font-family: Poppins;
+                src: url(./Fonts/Poppins);
+            }
+        </style>
+    </head>
+
+    <body style="margin: 0%; font-family: Poppins;">
+
+        <div class="video-bg">
+            
+            <video autoplay loop muted src="Tasks/EduWebPage/course-video.mp4" class="video"></video>
+
+            <div class="video-front">
+
+                <header class="header">
+                    
+                    <div class="trans-border height-100 centered" style="width: 86%;">
+
+                        <h1 class="logo">EDU MEETING</h1>
+                        
+                        <ul class="div-list">
+                            <a class="list">HOME</a>
+                            <a class="list">MEETINGS</a>
+                            <a class="list">APPLY NOW</a>
+                            <a class="list">PAGES</a> <span style="transform: rotate(90deg); color: white; margin-left: -7px; font-weight: 300; cursor: default;"> > </span>
+                            <a class="list">COURSES</a>
+                            <a class="list">CONTACT US</a>
+                        </ul>
+
+                    </div>
+
+                </header>
+
+                <div class="div-caption">
+
+                    <h6 class="hello">HELLO STUDENTS</h6>
+                    
+                    <h2 class="welcome">WELCOME TO EDUCATION</h2>
+                    
+                    <a class="caption">This is an edu meeting HTML CSS template provided by <span class="clr h">Template website</span> . This is a Bootstrap v5.1.3 layout The video background is taken from Pexels website, a group of youmg people by <span class="clr h">Pressmaster</span>.</a>
+
+                    <div style="margin-top: 30px;">
+                        
+                        <a class="red-button">JOIN US NOW!</a>
+                        
+                    </div>
+
+                </div>
+                    
+            </div>
+            
+        </div>
+
+        <!-- Services -->
+
+        <div class="trans-border" style="width: 100%; height: 220px; margin-top: -135px; position: relative;">
+    
+            <div class="trans-border" style="width: 86%; height: 220px; position: relative; margin-left: auto; margin-right: auto;">
+            
+                
+                <div class="services left">
+    
+                    <img src="Tasks/EduWebPage/Education.png" alt="">
+                    
+                    <h4 style="font-size: 18px; font-weight: 600; font-family: Poppins;">Best Education</h4>
+    
+                    <p style="font-size: 13px; font-family: Poppins;">Suspendisse tempor mauris a sem elementum bibendum. Praesent facilisis massa non vestibulum.</p>
+                    
+                </div>
+    
+                <div class="services right">
+    
+                    <img src="Tasks/EduWebPage/Teachers.png" alt="">
+                    
+                    <h4 style="font-size: 18px; font-weight: 600; font-family: Poppins;">Best Teachers</h4>
+    
+                    <p style="font-size: 13px; font-family: Poppins;">Suspendisse tempor mauris a sem elementum bibendum. Praesent facilisis massa non vestibulum.</p>
+                    
+                </div>
+    
+                <div class="services centered">
+    
+                    <img src="Tasks/EduWebPage/Students.png" alt="">
+                    
+                    <h4 style="font-size: 18px; font-weight: 600; font-family: Poppins;">Best Students</h4>
+    
+                    <p style="font-size: 13px; font-family: Poppins;">Suspendisse tempor mauris a sem elementum bibendum. Praesent facilisis massa non vestibulum.</p>
+                    
+                </div>
+            
+            </div>
+
+            <div style="border: 1px solid transparent; width: 100%; height: 100%; top: 50%; transform: translateY(-25px); position: absolute;">
+
+                <p class="arrows margin-left left"> < </p>
+
+                <p class="arrows margin-right right"> > </p>
+
+            </div>
+
+        </div>
+
+        <div class="bg" style="background-image: url(Tasks/EduWebPage/meetings-bg.jpg); height: 1000px; margin-top: -135px; padding-top: 280px; padding-bottom: 75px;">
+
+            <div style="border: 1px solid transparent; width: 86%; height: 1000px; margin-left: auto; margin-right: auto;">
+
+                <div style="border-bottom: 1px solid rgba(250, 250, 250, 0.15); width: 100%; height: 60px; margin-bottom: 50px;">
+
+                    <h2 style="color: white; font-size: 22px; font-weight: 700; text-align: center;">UPCOMING MEETINGS</h2>
+
+                </div>
+
+                <!-- Meeting Catgories -->
+
+                <div style="border: 1px solid transparent; width: 33%; height: 870px; float: left;">
+
+                    <div style="min-width: 65%; min-height: 360px; background-color: white; border-radius: 20px; padding: 40px; margin-right: 45px;">
+
+                        <h4 style="font-size: 18px; font-weight: 600; color: #1f272b; margin-bottom: 30px; padding-bottom: 20px; margin-top: 0px; border-bottom: 1px solid #eee;">Meeting Catgories</h4>
+
+                        <p class="list2MC">Sed tempusenim leo</p>
+                        <p class="list2MC">Aenean molestiequis</p>
+                        <p class="list2MC">Cras et metus vestibulum</p>
+                        <p class="list2MC">Nam et Condimentum</p>
+                        <p class="list2MC">Phasellus nec sapien</p>
+
+                        <div style="border-top: 1px solid #eee; padding-top: 15px; margin-top: 30px; text-align: center;">
+
+                            <p class="red-btn2">All Upcoming Meetings</p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div style="border: 1px solid transparent; width: 66.5%; height: 810px; float: right;">
+                    
+                    <!-- First Line -->
+
+                    <div style="border: 1px solid transparent; width: 48.5%; height: 100%; float: left;">
+
+                        <!-- Box one -->
+
+                        <div style="border: 1px solid transparent; width: 95%; min-height: 380px; float: right;">
+
+                            <div style="top: 20px; left: 20px; position: relative;">
+
+                                <span style="font-size: 16px; color: #1f272b; font-weight: 600; background-color: rgba(250, 250, 250, 0.9); padding: 7px 12px; border-radius: 10px;">$22.00</span>
+                                
+                            </div>
+
+                            <img src="Tasks/EduWebPage/meeting-01.jpg" style="width: 100%; margin-top: -20px; border-top-right-radius: 20px; border-top-left-radius: 20px;" class="h" alt="">
+
+                            <div style="min-height: 80px; background-color: #fff; padding: 30px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+
+                                <div style="float: left; text-align: center; margin-right: 20px;">
+
+                                    <h6 style="font-size: 13px; margin-top: 0px; margin-bottom: 0px; font-weight: 600; color: #a12c2f; display: inline-block;">Nov <span style="display: block; color: #1f272b; font-size: 22px; margin-top: 7px;">10</span></h6>
+
+                                </div>
+
+                                <h4 class="h" style="font-size: 18px; color: #1f272b; font-weight: 600; margin-bottom: 15px; margin-top: 0px; display: inline-block;">New Lecturers Meeting</h4>
+
+                                <p style="margin: 0px; color: #1f272b; font-size: 14px; line-height: 25px; margin-left: 50px;">Morbi in libero blandit lectus <br> cursus ullamcorper</p>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Box Two -->
+
+                        <div style="border: 1px solid transparent; width: 95%; height: 380px; margin-top: 25px; float: right;">
+
+                            <div style="top: 20px; left: 20px; position: relative;">
+
+                                <span style="font-size: 16px; color: #1f272b; font-weight: 600; background-color: rgba(250, 250, 250, 0.9); padding: 7px 12px; border-radius: 10px;">$14.00</span>
+                                
+                            </div>
+
+                            <img src="Tasks/EduWebPage/meeting-03.jpg" style="width: 100%; margin-top: -20px; border-top-right-radius: 20px; border-top-left-radius: 20px;" class="h" alt="">
+
+                            <div style="min-height: 80px; background-color: #fff; padding: 30px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+
+                                <div style="float: left; text-align: center; margin-right: 20px;">
+
+                                    <h6 style="font-size: 13px; margin-top: 0px; margin-bottom: 0px; font-weight: 600; color: #a12c2f; display: inline-block;">Nov <span style="display: block; color: #1f272b; font-size: 22px; margin-top: 7px;">26</span></h6>
+
+                                </div>
+
+                                <h4 class="h" style="font-size: 18px; color: #1f272b; font-weight: 600; margin-bottom: 15px; margin-top: 0px; display: inline-block;">Higher Education Conference</h4>
+
+                                <p style="margin: 0px; color: #1f272b; font-size: 14px; line-height: 25px; margin-left: 50px;">Morbi in libero blandit lectus <br> cursus ullamcorper</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Second Line -->
+                    
+                    <div style="border: 1px solid transparent; width: 48.5%; height: 100%; float: right;">
+                        
+                        <!-- Box One -->
+
+                        <div style="border: 1px solid transparent; width: 95%; min-height: 380px;">
+
+                            <div style="top: 20px; left: 20px; position: relative;">
+
+                                <span style="font-size: 16px; color: #1f272b; font-weight: 600; background-color: rgba(250, 250, 250, 0.9); padding: 7px 12px; border-radius: 10px;">$36.00</span>
+                                
+                            </div>
+
+                            <img src="Tasks/EduWebPage/meeting-02.jpg" style="width: 100%; margin-top: -20px; border-top-right-radius: 20px; border-top-left-radius: 20px;" class="h" alt="">
+
+                            <div style="min-height: 80px; background-color: #fff; padding: 30px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+
+                                <div style="float: left; text-align: center; margin-right: 20px;">
+
+                                    <h6 style="font-size: 13px; margin-top: 0px; margin-bottom: 0px; font-weight: 600; color: #a12c2f; display: inline-block;">Nov <span style="display: block; color: #1f272b; font-size: 22px; margin-top: 7px;">24</span></h6>
+
+                                </div>
+
+                                <h4 class="h" style="font-size: 18px; color: #1f272b; font-weight: 600; margin-bottom: 15px; margin-top: 0px; display: inline-block;">Online Teaching Techniques</h4>
+
+                                <p style="margin: 0px; color: #1f272b; font-size: 14px; line-height: 25px; margin-left: 50px;">Morbi in libero blandit lectus <br> cursus ullamcorper</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Box Two -->
+
+                        <div style="border: 1px solid transparent; width: 95%; height: 380px; margin-top: 25px;">
+
+                            <div style="top: 20px; left: 20px; position: relative;">
+
+                                <span style="font-size: 16px; color: #1f272b; font-weight: 600; background-color: rgba(250, 250, 250, 0.9); padding: 7px 12px; border-radius: 10px;">$48.00</span>
+                                
+                            </div>
+
+                            <img src="Tasks/EduWebPage/meeting-04.jpg" style="width: 100%; margin-top: -20px; border-top-right-radius: 20px; border-top-left-radius: 20px;" class="h" alt="">
+
+                            <div style="min-height: 80px; background-color: #fff; padding: 30px; border-bottom-right-radius: 20px; border-bottom-left-radius: 20px;">
+
+                                <div style="float: left; text-align: center; margin-right: 20px;">
+
+                                    <h6 style="font-size: 13px; margin-top: 0px; margin-bottom: 0px; font-weight: 600; color: #a12c2f; display: inline-block;">Nov <span style="display: block; color: #1f272b; font-size: 22px; margin-top: 7px;">30</span></h6>
+
+                                </div>
+
+                                <h4 class="h" style="font-size: 18px; color: #1f272b; font-weight: 600; margin-bottom: 15px; margin-top: 0px; display: inline-block;">Student Training Meetup</h4>
+
+                                <p style="margin: 0px; color: #1f272b; font-size: 14px; line-height: 25px; margin-left: 50px;">Morbi in libero blandit lectus <br> cursus ullamcorper</p>
+
+                            </div>
+
+                        </div>
+                    
+                    </div>
+
+                </div>
+
+            </div>
+            
+        </div>
+
+        <div class="bg" style="background-image: url(Tasks/EduWebPage/apply-bg.jpg); padding: 140px 0px; height: 600px;">
+
+            <div style="border: 1px solid transparent; width: 86%; height: 100%; margin-left: auto; margin-right: auto;">
+
+                <!-- Box One -->
+                    <!-- 1. -->
+                
+                <div style="border: 1px solid transparent; width: 49%; height: 100%; float: left;">
+
+                    <div style="border: 1px solid transparent; max-width: 960px; min-height: 180px; background-color: rgba(250, 250, 250, 0.15); margin-top: 20px; margin-bottom: 30px; padding: 40px;">
+
+                        <h3 style="font-size: 24px; font-weight: 700; color: #fff; margin-top: 0px; margin-bottom: 20px;">APPLY FOR BACHELOR DEGREE</h3>
+
+                        <p style="font-size: 14px; line-height: 25px; color: #fff; margin-top: 0px; margin-bottom: 20px;">You are allowed to use this edu meeting CSS template for your school or university or business. You can feel free to modify or edit this layout.</p>
+
+                        <div class="red-button">Join Us Now!</div>
+
+                    </div>
+
+                    <!-- 2. -->
+
+                    <div style="border: 1px solid transparent; max-width: 960px; min-height: 180px; background-color: rgba(250, 250, 250, 0.15); padding: 40px;">
+
+                        <h3 style="font-size: 24px; font-weight: 700; color: #fff; margin-top: 0px; margin-bottom: 20px;">APPLY FOR BACHELOR DEGREE</h3>
+
+                        <p style="font-size: 14px; line-height: 25px; color: #fff; margin-top: 0px; margin-bottom: 20px;">You are not allowed to redistribute the template ZIP file on any other template website. Please contact us for more information.</p>
+
+                        <div class="red-button" style="background-color: orange;">Join Us Now!</div>
+
+                    </div>
+
+                    <!-- Box Two -->
+
+                </div>
+
+                <div style="border: 1px solid transparent; width: 49%; height: 100%; float: right;">
+
+                    <div style="border: 1px solid transparent; width: 80%; height: 530px; border-radius: 20px; background-color: white; padding: 40px; float: right;">
+
+                        <article>
+                            
+                            <div style="padding: 16px; padding-bottom: 0px; color: orange;" class="h">
+
+                                <span style="font-size: 18px; font-weight: 700;" >About Edu Meeting HTML Template</span>
+                                <span style="font-size: 35px; font-weight: 600; transform: rotate(90deg); margin-top: -10; float: right;"> > </span>
+
+                            </div>
+
+                            <div style="padding: 16px 20px;">
+
+                                <p style="line-height: 25px; font-size: 14px; padding: 20px; padding-bottom: 0%; border-bottom: 1px solid #eee; margin: 0px;">If you want to get the latest collection of HTML CSS templates for your websites, you may visit <span class="clr h">Too CSS website</span>, if you need a working contact from script, please visit <span class="clr h">our contact page</span> for more info.</p>
+                                
+                            </div>
+
+                        </article>
+
+                        <article>
+                            
+                            <div style="padding: 16px; padding-bottom: 0px;" class="h">
+
+                                <span style="font-size: 18px; font-weight: 700;" >HTML CSS Bootstrap Layout</span>
+                                <span style="font-size: 35px; font-weight: 600; margin-top: -10; float: right;"> > </span>
+
+                            </div>
+
+                            <div style="padding: 16px 20px;">
+
+                                <p style="line-height: 25px; font-size: 14px; padding: 20px; padding-bottom: 0%; border-bottom: 1px solid #eee; margin: 0px;">Etiam posuere metus orci, vel consectetur elit imperdiet eu.</p>
+                                
+                            </div>
+
+                        </article>
+
+                        <article>
+                            
+                            <div style="padding: 16px; padding-bottom: 0px;" class="h">
+
+                                <span style="font-size: 18px; font-weight: 700;" >Please tell your friends</span>
+                                <span style="font-size: 35px; font-weight: 600; margin-top: -10; float: right;"> > </span>
+
+                            </div>
+
+                            <div style="padding: 16px 20px;">
+
+                                <p style="line-height: 25px; font-size: 14px; padding: 20px; padding-bottom: 0%; border-bottom: 1px solid #eee; margin: 0px;">Ut vehicula mauris est, sed sodales justo rhoncus eu. Morbi</p>
+                                
+                            </div>
+
+                        </article>
+
+                        <article>
+                            
+                            <div style="padding: 16px; padding-bottom: 0px;" class="h">
+
+                                <span style="font-size: 18px; font-weight: 700;" >Share this to your colleagues</span>
+                                <span style="font-size: 35px; font-weight: 600; margin-top: -10; float: right;"> > </span>
+
+                            </div>
+
+                            <div style="padding: 16px 20px;">
+
+                                <p style="line-height: 25px; font-size: 14px; padding: 20px; padding-bottom: 0%; border-bottom: 1px solid #eee; margin: 0px;">Maecenas suscipit enim libero, vel lobortis justo</p>
+                                
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+                
+            </div>
+
+        </div>
+
+        <!-- Courses -->
+
+        <div class="bg" style="height: 540px; background-image: url(Tasks/EduWebPage/meetings-bg.jpg); padding-top: 140px; padding-bottom: 130px;">
+
+            <div style="border: 1px solid transparent; width: 86%; height: 100%; margin-left: auto; margin-right: auto;">
+
+                <h6 style="margin-top: 0px; margin-bottom: 50px; padding-bottom: 20px; border-bottom: 1px solid rgba(250, 250, 250, 0.15); font-size: 22px; font-weight: 700; color: #fff;">OUR POPULAR COURSES</h6>
+
+                <div style="border: 1px solid transparent; width: 100%; height: 360px; display: flex;">
+
+                    <div style="border: 1px solid transparent; width: 302px; height: 100%; display: inline-block; margin-right: 30px;">
+
+                        <img src="Tasks/EduWebPage/course-03.jpg" style="width: 100%;" alt="">
+
+                        <div style="background-color: white; min-height: 170px;">
+
+                            <h4 style="padding: 25px; font-size: 18px; font-weight: 500; line-height: 1.2; color: #1f272b; margin-top: 0px; margin-bottom: 0px; text-align: center; border-bottom: 1px solid #eee;">Web Design Templates at your fingertips</h4>
+
+                            <div style="height: 25px; padding: 25px;">
+                                
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="color: #a12c2f; font-size: 15px; font-weight: 600; text-align: right; float: right; margin: 0px; margin-top: 5px;">$340</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div style="border: 1px solid transparent; width: 302px; height: 100%; display: inline-block; margin-right: 30px;">
+
+                        <img src="Tasks/EduWebPage/course-04.jpg" style="width: 100%;" alt="">
+
+                        <div style="background-color: white; min-height: 170px;">
+
+                            <h4 style="padding: 25px; font-size: 18px; font-weight: 500; line-height: 1.2; color: #1f272b; margin-top: 0px; margin-bottom: 0px; text-align: center; border-bottom: 1px solid #eee;">Please visit our website again</h4>
+
+                            <div style="height: 25px; padding: 25px;">
+                                
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="color: #a12c2f; font-size: 15px; font-weight: 600; text-align: right; float: right; margin: 0px; margin-top: 5px;">$340</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div style="border: 1px solid transparent; width: 302px; height: 100%; display: inline-block; margin-right: 30px;">
+
+                        <img src="Tasks/EduWebPage/course-01.jpg" style="width: 100%;" alt="">
+
+                        <div style="background-color: white; min-height: 170px;">
+
+                            <h4 style="padding: 25px; font-size: 18px; font-weight: 500; line-height: 1.2; color: #1f272b; margin-top: 0px; margin-bottom: 0px; text-align: center; border-bottom: 1px solid #eee;">Responsive HTML Templates for you</h4>
+
+                            <div style="height: 25px; padding: 25px;">
+                                
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="color: #a12c2f; font-size: 15px; font-weight: 600; text-align: right; float: right; margin: 0px; margin-top: 5px;">$400</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div style="border: 1px solid transparent; width: 302px; height: 100%; display: inline-block;">
+
+                        <img src="Tasks/EduWebPage/course-02.jpg" style="width: 100%;" alt="">
+
+                        <div style="background-color: white; min-height: 170px;">
+
+                            <h4 style="padding: 25px; font-size: 18px; font-weight: 500; line-height: 1.2; color: #1f272b; margin-top: 0px; margin-bottom: 0px; text-align: center; border-bottom: 1px solid #eee;">Download free CSS Layouts for your business</h4>
+
+                            <div style="height: 25px; padding: 25px;">
+                                
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="font-size: 30px; font-weight: 600; color: orange; float: left; margin: 0px; margin-right: 1px;">*</p>
+                                <p style="color: #a12c2f; font-size: 15px; font-weight: 600; text-align: right; float: right; margin: 0px; margin-top: 5px;">$430</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div style="display: inline-block; text-align: center; width: 100%; height: 20px; margin-top: 40px;">
+
+                    <button style="width: 11px; height: 11px; background-color: #fff; margin: 0px 1px; border-radius: 50%; padding: 3px; cursor: pointer;">
+
+                    </button>
+
+                    <button style="width: 11px; height: 11px; background-color: #fff; margin: 0px 1px; border-radius: 50%; padding: 3px; cursor: pointer;">
+
+                    </button>
+
+                    <button style="width: 27px; height: 11px; background-color: #fff; margin: 0px 1px; border-radius: 50px; padding: 3px; cursor: pointer;">
+
+                    </button>
+
+                </div>
+                
+            </div>
+
+            <div style="border: 1px solid transparent; width: 100%; margin-top: -280px; transform: translateY(-25px);">
+
+                <p class="arrows left" style="margin-left: 30px;"> < </p>
+
+                <p class="arrows right" style="margin-right: 30px;"> > </p>
+
+            </div>
+
+        </div>
+
+        <!-- Facts -->
+
+        <div class="bg" style="background-image: url(Tasks/EduWebPage/facts-bg.jpg); height: 560px; padding: 140px 0px 125px 0px;">
+
+            <div style="width: 86%; height: 100%; margin-left: auto; margin-right: auto;">
+
+                <div style="width: 49%; height: 100%; float: left;">
+
+                    <div style="width: 100%;">
+
+                        <h2 style="font-size: 38px; font-weight: 700; line-height: 50px; letter-spacing: 0.5px; margin-top: 0px; margin-bottom: 50px; color: white;">A Few Facts About Our University</h2>
+
+                    </div>
+
+                    <div style="width: 48%; height: 410px; float: left;">
+
+                        <div style="min-width: 70%; background-color: rgba(250, 250, 250, 0.15); border-radius: 20px; padding: 25px 30px 35px 30px; margin: 15px 0px; text-align: center;">
+
+                            <div style="margin: 5px 0px; color: orange; font-weight: 700; font-size: 36px;">94%</div>
+                            <div style="font-size: 18px; font-weight: 500; color: white; letter-spacing: 0.5px;">Succesed Students</div>
+
+                        </div>
+
+                        <div style="min-width: 70%; background-color: rgba(250, 250, 250, 0.15); border-radius: 20px; padding: 25px 30px 35px 30px; margin: 30px 0px; text-align: center;">
+
+                            <div style="margin: 5px 0px; color: orange; font-weight: 700; font-size: 36px;">126</div>
+                            <div style="font-size: 18px; font-weight: 500; color: white; letter-spacing: 0.5px;">Current Teachers</div>
+
+                        </div>
+                        
+                    </div>
+
+                    <div style="width: 48%; height: 410px; float: right;">
+
+                        <div style="min-width: 70%; background-color: rgba(250, 250, 250, 0.15); border-radius: 20px; padding: 25px 30px 35px 30px; margin: 15px 0px; margin-top: 45px; text-align: center;">
+
+                            <div style="margin: 5px 0px; color: orange; font-weight: 700; font-size: 36px;">2345</div>
+                            <div style="font-size: 18px; font-weight: 500; color: white; letter-spacing: 0.5px;">New Students</div>
+
+                        </div>
+                        
+                        <div style="min-width: 70%; background-color: rgba(250, 250, 250, 0.15); border-radius: 20px; padding: 25px 30px 35px 30px; margin: 30px 0px; text-align: center;">
+
+                            <div style="margin: 5px 0px; color: orange; font-weight: 700; font-size: 36px;">32</div>
+                            <div style="font-size: 18px; font-weight: 500; color: white; letter-spacing: 0.5px;">Awards</div>
+
+                        </div>
+                        
+                    </div>
+
+                </div>
+                
+                <div style="width: 49%; height: 91%; float: right; margin-top: 50px;">
+
+                    <div style="max-width: 100%; margin-top: 30px;">
+
+                        <div style="background-image: url(Tasks/EduWebPage/video-item-bg.jpg); background-repeat: no-repeat; background-position: center; background-size: cover; border-radius: 20px; text-align: center; margin-left: 70px;">
+
+                            <a href="https://www.youtube.com/watch?v=HndV87XpkWg">
+
+                                <img src="Tasks/EduWebPage/play-icon.png" style="padding: 170px 0px; max-width: 56px;" alt="">
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Contact Us -->
+
+        <div class="bg" style="background-image: url(Tasks/EduWebPage/meetings-bg.jpg); height: 880px; padding-top: 140px;">
+
+            <div style="width: 86%; height: 535px; margin-left: auto; margin-right: auto;">
+
+                <div style="width: 74%; float: left;">
+
+                    <div style="background-color: white; border-radius: 20px; margin-top: 38px; padding: 40px;">
+
+                        <div style="width: 100%;">
+
+                            <h2 style="font-size: 22px; font-weight:700; margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px solid #eee; margin-top: 0px;">LET'S GET IN TOUCH</h2>
+
+                        </div>
+
+                        <div style="width: 31%; float: left;">
+
+                            <fieldset style="border: none; padding: 0px; margin: 0px;">
+
+                                <input type="text" placeholder="YOURNAME...*" required style="background-color: #f7f7f7; border: none; padding: 0px 15px; height: 40px; width: 100%; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 30px; color: #7a7a7a;">
+
+                            </fieldset>
+
+                        </div>
+
+                        <div style="width: 31%; float: right;">
+
+                            <fieldset style="border: none; padding: 0px; margin: 0px;">
+
+                                <input type="text" placeholder="SUBJECT...*" required style="background-color: #f7f7f7; border: none; padding: 0px 15px; height: 40px; width: 100%; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 30px; color: #7a7a7a;">
+
+                            </fieldset>
+
+                        </div>
+
+                        <div style="width: 31%; margin-left: auto; margin-right: auto;">
+
+                            <fieldset style="border: none; padding: 0px; margin: 0px;">
+
+                                <input type="text" placeholder="YOUR EMAIL..." required style="background-color: #f7f7f7; border: none; padding: 0px 15px; height: 40px; width: 100%; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 30px; color: #7a7a7a;">
+
+                            </fieldset>
+
+                        </div>
+
+                        <div style="width: 100%;">
+
+                            <fieldset style="width: 100%; border: none; padding: 0px; margin: 0px;">
+
+                                <textarea type="text" placeholder="YOUR MESSAGE..." required style="background-color: #f7f7f7; border: none; padding: 0px 15px; width: 100%; min-height: 140px; max-height: 180px; border-radius: 20px; font-size: 13px; font-weight: 500; margin-bottom: 30px; color: #7a7a7a;"></textarea>
+
+                            </fieldset>
+
+                        </div>
+
+                        <div style="width: 100%;">
+
+                            <fieldset style="border: none; padding: 0px; margin: 0px;">
+
+                                <button class="red-button" style="border: none;">SEND MESSAGE NOW</button>
+
+                            </fieldset>
+                            
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div style="width: 24%; min-height: 100%; float: right;">
+
+                    <div style="background-color: #a12c2f; border-radius: 20px; padding: 40px;">
+
+                        <ul style="margin-bottom: 0px; padding: 0px; margin: 0px;">
+
+                            <li style="border-bottom: 1px solid rgba(250, 250, 250, 0.15); margin-bottom: 30px; padding-bottom: 30px; display: inline-block; list-style: none;">
+                        
+                                <h6 style="font-size: 15px; font-weight: 600; margin-top: 0px; margin-bottom: 10px; color: white;">Phone Number</h6>
+                                <span style="font-size: 18px; font-weight: 700; color: white; display: block;">010-020-0340</span>
+
+                            </li>
+                            
+                            <li style="border-bottom: 1px solid rgba(250, 250, 250, 0.15); margin-bottom: 30px; padding-bottom: 30px; display: inline-block; list-style: none;">
+                        
+                                <h6 style="font-size: 15px; font-weight: 600; margin-top: 0px; margin-bottom: 10px; color: white;">Email Address</h6>
+                                <span style="font-size: 18px; font-weight: 700; color: white; display: block;">info@gmail.com</span>
+
+                            </li>
+                            
+                            <li style="border-bottom: 1px solid rgba(250, 250, 250, 0.15); margin-bottom: 30px; padding-bottom: 30px; display: inline-block; list-style: none;">
+                        
+                                <h6 style="font-size: 15px; font-weight: 600; margin-top: 0px; margin-bottom: 10px; color: white;">Street Address</h6>
+                                <span style="font-size: 18px; font-weight: 700; color: white; display: block;">Rio de Janeiro - RJ, 22795-008, Brazil</span>
+
+                            </li>
+                            
+                            <li style="display: inline-block; list-style: none;">
+                        
+                                <h6 style="font-size: 15px; font-weight: 600; margin-top: 0px; margin-bottom: 10px; color: white;">Website URL</h6>
+                                <span style="font-size: 18px; font-weight: 700; color: white; display: block;">www.meeting.edu</span>
+
+                            </li>
+                            
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <footer style="text-align: center; margin-top: 140px; border-top: 1px solid rgba(250, 250, 250, 0.15); padding: 50px 0px;">
+
+                <p style="font-size: 14px; line-height: 25px; color: white;">
+
+                    COPYRIGHT © 2022 EDU MEETING CO., LTD. ALL RIGHTS RESERVED. <br> DESIGN: <span style="color: orange; cursor: pointer;">TEMPLATEMO</span> <br> DISTIBUTED BY: <span style="color: orange; cursor: pointer;">THEMEWAGON</span>
+
+                </p>
+
+            </footer>
+
+        </div>
+        
+    </body>
+</html>
